@@ -1,0 +1,17 @@
+{
+  "name": "escuadron-gamers-discord-bot",
+  "version": "1.0.0",
+  "description": "Bot de Discord para compartir automáticamente las publicaciones de Escuadrón Gamers",
+  "main": "railway-bot.js",
+  "scripts": {
+    "start": "node railway-bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0-rc.12"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
